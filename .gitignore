@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# PyInstaller build
+build/
+dist/
+*.spec
+!iphone_scan_tool.spec
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# 扫描结果 (不入 git)
+results/
+scan_output/
+*.json
+!sample_*.json
+
+# Env
+.env
+*.key
